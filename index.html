@@ -17,7 +17,7 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,600..800&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,600..800&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,600..800&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet"></noscript>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Dom Fattello","description":"Dom Fattello, a pizza quadrada de Maringá: pizza de metro com 32 pedaços, pizza quadrada com até 3 sabores e esfihas artesanais. Av. Tuiuti, 1142. Terça a domingo, das 18h às 23h30.","telephone":"(44) 99969-2455","address":{"@type":"PostalAddress","streetAddress":"Av. Tuiuti, 1142","addressLocality":"Maringá/PR","addressCountry":"BR"},"openingHours":["Terça a domingo 18h às 23h30"],"hasMenu":{"@type":"Menu","hasMenuSection":[{"@type":"MenuSection","name":"Pizzas quadradas","hasMenuItem":[{"@type":"MenuItem","name":"Pizza de metro","description":"32 pedaços para dividir com a galera."},{"@type":"MenuItem","name":"Pizza Quadrada Grande","description":"12 pedaços e até 3 sabores. De terça a quinta, R$ 74,90 em sabores selecionados."}]},{"@type":"MenuSection","name":"Sabores salgados","hasMenuItem":[{"@type":"MenuItem","name":"Calabresa","description":"O clássico, com massa fininha e cebola."},{"@type":"MenuItem","name":"Pepperoni","description":"Sabor marcante com queijo derretendo."},{"@type":"MenuItem","name":"Muçarela","description":"Muito queijo, gratinado no forno."},{"@type":"MenuItem","name":"Batata palha","description":"Coberta de batata palha crocante."}]},{"@type":"MenuSection","name":"Sabores doces","hasMenuItem":[{"@type":"MenuItem","name":"Marnata","description":"Chocolate com morango."}]},{"@type":"MenuSection","name":"Esfihas","hasMenuItem":[{"@type":"MenuItem","name":"Esfiha de queijos com Doritos","description":"Queijos com a crocância do Doritos."},{"@type":"MenuItem","name":"Esfihas artesanais","description":"Maiores que o tamanho convencional, em sabores salgados e doces."}]}]}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Dom Fattello","description":"Dom Fattello, a pizza quadrada de Maringá: pizza de metro com 32 pedaços, pizza quadrada com até 3 sabores e esfihas artesanais. Av. Tuiuti, 1142. Terça a domingo, das 18h às 23h30.","telephone":"(44) 99969-2455","address":{"@type":"PostalAddress","streetAddress":"Av. Tuiuti, 1142 — Vila Morangueira, CEP 87046-360","addressLocality":"Maringá/PR","addressCountry":"BR"},"openingHours":["Terça a domingo 18h às 23h30"],"hasMenu":{"@type":"Menu","hasMenuSection":[{"@type":"MenuSection","name":"Pizzas quadradas","hasMenuItem":[{"@type":"MenuItem","name":"Pizza de metro","description":"32 pedaços para dividir com a galera."},{"@type":"MenuItem","name":"Pizza Quadrada Grande","description":"12 pedaços e até 3 sabores. De terça a quinta, R$ 74,90 em sabores selecionados."}]},{"@type":"MenuSection","name":"Sabores salgados","hasMenuItem":[{"@type":"MenuItem","name":"Calabresa","description":"O clássico, com massa fininha e cebola."},{"@type":"MenuItem","name":"Pepperoni","description":"Sabor marcante com queijo derretendo."},{"@type":"MenuItem","name":"Muçarela","description":"Muito queijo, gratinado no forno."},{"@type":"MenuItem","name":"Batata palha","description":"Coberta de batata palha crocante."}]},{"@type":"MenuSection","name":"Sabores doces","hasMenuItem":[{"@type":"MenuItem","name":"Marnata","description":"Chocolate com morango."}]},{"@type":"MenuSection","name":"Esfihas","hasMenuItem":[{"@type":"MenuItem","name":"Esfiha de queijos com Doritos","description":"Queijos com a crocância do Doritos."},{"@type":"MenuItem","name":"Esfihas artesanais","description":"Maiores que o tamanho convencional, em sabores salgados e doces."}]}]}}</script>
 <style>
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -90,6 +90,12 @@ nav a:hover{color:var(--mus);background-size:100% 2px}
 .plate figcaption{position:absolute;left:-1.2rem;bottom:1.6rem;background:var(--mus);color:var(--char);font:800 1rem/1.15 "Bricolage Grotesque",sans-serif;padding:.8rem 1rem;border-radius:.35rem;box-shadow:0 14px 26px -14px rgba(34,31,27,.6);max-width:14rem}
 .rate{display:inline-flex;align-items:center;gap:.5rem;font:700 .95rem "Bricolage Grotesque",sans-serif;margin-bottom:1.2rem}
 .rate .st{color:var(--mus);letter-spacing:.08em}
+.quotes.withscore{grid-template-columns:15rem repeat(3,minmax(0,1fr));gap:1.2rem}
+.quotes.withscore .score{grid-row:span 2}
+.quotes.withscore figure{background:#FBF7EF;border:1px solid var(--line);border-radius:.6rem;padding:1.4rem 1.5rem;margin:0;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+.quotes.withscore figure:hover{transform:translateY(-4px);box-shadow:0 18px 30px -22px rgba(34,31,27,.5)}
+.quotes.withscore blockquote{font-size:1.15rem;flex:1}
+.quotes figure .st{color:var(--mus);letter-spacing:.1em;font-size:.95rem;margin-bottom:.5rem}
 .score{background:var(--char);color:#F4EDE1;border-radius:.5rem;padding:1.8rem 2rem;display:grid;align-content:center;gap:.3rem;justify-items:start}
 .score b{font:800 clamp(3.4rem,7vw,5rem)/.9 "Bricolage Grotesque",sans-serif;color:var(--mus)}
 .score .st{color:var(--mus);letter-spacing:.12em;font-size:1.3rem}
@@ -156,6 +162,13 @@ section{padding:5rem 0}
 .story p{margin:0 0 1rem;font-size:1.15rem}
 .story ul{list-style:none;padding:0;margin:1.6rem 0 0;display:grid;gap:.6rem;font-family:"Bricolage Grotesque",sans-serif;font-weight:600}
 .story li::before{content:"✦";color:var(--mus);margin-right:.6rem}
+/* selo com o logo e um anel de texto girando devagar (preenche a coluna) */
+.emblem{position:relative;width:min(19rem,80%);aspect-ratio:1;margin:2.4rem auto 0}
+.emblem svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 40s linear infinite}
+.emblem text{font:700 11px "Bricolage Grotesque",sans-serif;fill:var(--mus);letter-spacing:.18em}
+.emblem img{position:absolute;inset:17%;width:66%;height:66%;border-radius:50%;box-shadow:0 0 0 6px rgba(239,231,214,.12),0 24px 40px -20px rgba(0,0,0,.6);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.emblem:hover img{transform:rotate(-14deg) scale(1.05)}
+@keyframes spin{to{transform:rotate(360deg)}}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:.8rem}
 .gal img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:.4rem}
 .quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2.5rem}
@@ -212,6 +225,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
   .hero .sub,.story .wrap,.visit .wrap,.hero.split,.promo .wrap{grid-template-columns:1fr}
   .plate figcaption{left:.8rem}
   .plate .seal{width:5.5rem;height:5.5rem;top:-1rem;right:-.4rem}
+  .emblem{margin:2rem auto 0}
+  .quotes.withscore{grid-template-columns:1fr}
+  .quotes.withscore .score{grid-row:auto}
   .marquee span{font-size:1rem;padding:.8rem 1.2rem}
   .promo .pr{text-align:left}
   .acts{justify-content:flex-start}
@@ -240,13 +256,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 
 <main id="inicio">
 <div class="wrap hero split"><div>
-  <div class="rate"><span class="st" aria-hidden="true">★★★★★</span>4,8 no Google · 1,1 mil avaliações</div>
+  <div class="rate"><span class="st" aria-hidden="true">★★★★★</span>4,8 no Google · 1.070 avaliações</div>
   <h1>Dom Fattello</h1>
   <div class="sub"><div><p class="tag">A pizza quadrada de Maringá</p><p class="lead">Pizza de metro com 32 pedaços, pizza quadrada com até 3 sabores e esfihas artesanais maiores que o normal. Feita para dividir.</p></div>
   <div class="acts"><a class="btn" href="https://wa.me/5544999692455?text=Ol%C3%A1!%20Vi%20o%20site%20do%20Dom%20Fattello%20e%20gostaria%20de%20fazer%20uma%20reserva." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>Pedir pelo WhatsApp</a><a class="btn dark" href="#cardapio">Ver o cardápio</a></div></div>
   <div class="hours" style="margin-top:2.2rem"><span><b>Terça a domingo</b> 18h às 23h30</span></div>
   </div><figure class="plate"><img class="main" fetchpriority="high" src="img/pizza-de-metro-480.webp" alt="Pizza de metro com 32 pedaços" width="600" height="750"><figcaption>Pizza de metro com 32 pedaços</figcaption><img class="seal" src="img/logo.svg" alt="" width="120" height="120"></figure></div>
-  <div class="marquee" aria-hidden="true"><div class="tr"><span>Pizza de metro com 32 pedaços</span><span>Pizza quadrada com até 3 sabores</span><span>Esfihas artesanais, salgadas e doces</span><span>Nota 4,8 no Google (1,1 mil avaliações)</span><span>Pizza de metro com 32 pedaços</span><span>Pizza quadrada com até 3 sabores</span><span>Esfihas artesanais, salgadas e doces</span><span>Nota 4,8 no Google (1,1 mil avaliações)</span></div></div>
+  <div class="marquee" aria-hidden="true"><div class="tr"><span>Pizza de metro com 32 pedaços</span><span>Pizza quadrada com até 3 sabores</span><span>Esfihas artesanais, salgadas e doces</span><span>Nota 4,8 no Google (1.070 avaliações)</span><span>Pizza de metro com 32 pedaços</span><span>Pizza quadrada com até 3 sabores</span><span>Esfihas artesanais, salgadas e doces</span><span>Nota 4,8 no Google (1.070 avaliações)</span></div></div>
 <section class="promo" aria-label="Promoção" style="padding:0"><div class="wrap"><div><span class="plab">Terça a quinta</span><h2>Pizza Quadrada Grande: 12 pedaços e até 3 sabores</h2><p>Para reunir a família e chamar os amigos sem gastar muito.</p><small>Promoção válida de terça a quinta-feira, em sabores selecionados.</small></div><div class="pr"><b>R$ 74,90</b><a class="btn" href="https://wa.me/5544999692455?text=Ol%C3%A1!%20Vi%20o%20site%20do%20Dom%20Fattello%20e%20gostaria%20de%20fazer%20uma%20reserva." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>Pedir pelo WhatsApp</a></div></div></section>
 
 
@@ -260,14 +276,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 
 <section id="casa" class="story"><div class="wrap">
   <div><h2>Pizza que impressiona antes da primeira mordida.</h2><div class="ph"><img src="img/batata-palha-480.webp" alt="Ambiente do Dom Fattello" loading="lazy" width="1000" height="750"></div></div>
-  <div><p>Na Dom Fattello a pizza é quadrada e chega para dividir: a pizza de metro tem 32 pedaços e ocupa a mesa toda. Borda dourada, massa no ponto certo e recheio de ponta a ponta.</p><p>As esfihas são artesanais e maiores que o tamanho convencional, com sabores salgados e doces.</p><ul><li>Pizza de metro com 32 pedaços</li><li>Pizza quadrada com até 3 sabores</li><li>Esfihas artesanais, salgadas e doces</li><li>Nota 4,8 no Google (1,1 mil avaliações)</li></ul></div>
+  <div><p>Na Dom Fattello a pizza é quadrada e chega para dividir: a pizza de metro tem 32 pedaços e ocupa a mesa toda. Borda dourada, massa no ponto certo e recheio de ponta a ponta.</p><p>As esfihas são artesanais e maiores que o tamanho convencional, com sabores salgados e doces.</p><ul><li>Pizza de metro com 32 pedaços</li><li>Pizza quadrada com até 3 sabores</li><li>Esfihas artesanais, salgadas e doces</li><li>Nota 4,8 no Google (1.070 avaliações)</li></ul><div class="emblem" aria-hidden="true"><svg viewBox="0 0 200 200"><defs><path id="anel" d="M100,100 m-84,0 a84,84 0 1,1 168,0 a84,84 0 1,1 -168,0"/></defs><text><textPath href="#anel" textLength="520" lengthAdjust="spacing">DOM FATTELLO ✦ A PIZZA QUADRADA DE MARINGÁ ✦ </textPath></text></svg><img src="img/logo.svg" alt="" width="150" height="150"></div></div>
 </div></section>
 
 
 
-<section><div class="wrap"><div class="title"><h2>Quem provou</h2></div><div class="quotes"><figure><blockquote>“Excelente atendimento, melhor pizza e esfiha de Maringá e região.”</blockquote><figcaption>Cliente no Google</figcaption></figure><div class="score"><b>4,8</b><span class="st" aria-hidden="true">★★★★★</span><span>1,1 mil avaliações no Google</span></div></div></div></section>
+<section><div class="wrap"><div class="title"><h2>Quem provou</h2></div><div class="quotes withscore"><div class="score"><b>4,8</b><span class="st" aria-hidden="true">★★★★★</span><span>1.070 avaliações no Google</span></div><figure class="rv"><span class="st" aria-hidden="true">★★★★★</span><blockquote>“Lugar maravilhoso para fazer uma refeição com amigos e família! Pizza deliciosa e atendimento excelente! Recomendo muito!”</blockquote><figcaption>Deise B., no Google</figcaption></figure><figure class="rv"><span class="st" aria-hidden="true">★★★★★</span><blockquote>“Pizzaria incrível, tudo o que pedimos estava muito bom e o atendimento foi o diferencial. Voltaremos muitas vezes com toda certeza.”</blockquote><figcaption>Tais B., no Google</figcaption></figure><figure class="rv"><span class="st" aria-hidden="true">★★★★★</span><blockquote>“Pizza maravilhosa. Somos de Guarapuava e com toda certeza, quando estivermos em Maringá, será a pizzaria que voltaremos.”</blockquote><figcaption>Karina M., no Google</figcaption></figure><figure class="rv"><span class="st" aria-hidden="true">★★★★★</span><blockquote>“Massa fofinha, recheio generoso e saboroso, preço acessível.”</blockquote><figcaption>Rafa, no Google</figcaption></figure><figure class="rv"><span class="st" aria-hidden="true">★★★★★</span><blockquote>“A pizza ficou pronta dentro do prazo estipulado. Ela tem um formato diferente que é bem legal.”</blockquote><figcaption>Gabriel M., no Google</figcaption></figure><figure class="rv"><span class="st" aria-hidden="true">★★★★★</span><blockquote>“Maravilhoso, pizza excelente, ambiente muito agradável, atendimento top. Parabéns!”</blockquote><figcaption>Débora N., no Google</figcaption></figure></div></div></section>
 
-<section style="padding-top:0"><div class="wrap faq"><div class="title"><h2>Antes de vir</h2></div><details><summary>Qual o horário de funcionamento?</summary><p>De terça a domingo, das 18h às 23h30.</p></details><details><summary>Como faço o pedido?</summary><p>Pelo WhatsApp (44) 99969-2455.</p></details><details><summary>Quantos sabores cabem na pizza quadrada?</summary><p>A Pizza Quadrada Grande tem 12 pedaços e até 3 sabores.</p></details><details><summary>A promoção vale todos os dias?</summary><p>Vale de terça a quinta-feira, em sabores selecionados.</p></details></div></section>
+<section style="padding-top:0"><div class="wrap faq"><div class="title"><h2>Antes de vir</h2></div><details><summary>Qual o horário de funcionamento?</summary><p>De terça a domingo, das 18h às 23h30.</p></details><details><summary>Como faço o pedido?</summary><p>Pelo WhatsApp (44) 99969-2455.</p></details><details><summary>Vocês fazem entrega?</summary><p>Sim. Você pode comer no local, retirar na porta ou pedir para entregar. Fale pelo WhatsApp.</p></details><details><summary>Quantos sabores cabem na pizza quadrada?</summary><p>A Pizza Quadrada Grande tem 12 pedaços e até 3 sabores.</p></details><details><summary>A promoção vale todos os dias?</summary><p>Vale de terça a quinta-feira, em sabores selecionados.</p></details></div></section>
 
 <section id="visite" class="visit"><div class="wrap">
   <div>
@@ -284,14 +300,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
   </div>
   <div>
   <dl>
-    <div><dt>Endereço</dt><dd>Av. Tuiuti, 1142, Maringá/PR</dd></div>
+    <div><dt>Endereço</dt><dd>Av. Tuiuti, 1142 — Vila Morangueira, CEP 87046-360, Maringá/PR</dd></div>
     <div><dt>Horários</dt><dd>Terça a domingo: 18h às 23h30</dd></div>
     <div><dt>Telefone</dt><dd>(44) 99969-2455</dd></div>
     
-    
+    <div><dt>Pagamento</dt><dd>Refeição no local, Retirada na porta, Entrega</dd></div>
   </dl>
-    <p class="how"><a class="go" href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Tuiuti%2C%201142%2C%20Maring%C3%A1%2FPR" target="_blank" rel="noopener">Como chegar</a></p>
-    <iframe class="map" title="Mapa: Av. Tuiuti, 1142, Maringá/PR" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Av.%20Tuiuti%2C%201142%2C%20Maring%C3%A1%2FPR&amp;output=embed"></iframe>
+    <p class="how"><a class="go" href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Tuiuti%2C%201142%20%E2%80%94%20Vila%20Morangueira%2C%20CEP%2087046-360%2C%20Maring%C3%A1%2FPR" target="_blank" rel="noopener">Como chegar</a></p>
+    <iframe class="map" title="Mapa: Av. Tuiuti, 1142 — Vila Morangueira, CEP 87046-360, Maringá/PR" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Av.%20Tuiuti%2C%201142%20%E2%80%94%20Vila%20Morangueira%2C%20CEP%2087046-360%2C%20Maring%C3%A1%2FPR&amp;output=embed"></iframe>
   </div>
 </div></section>
 </main>
